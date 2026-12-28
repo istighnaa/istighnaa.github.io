@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="51.00000000000001 51.00000000000001 198 198"><defs><clipPath id="r"><rect x="51.00000000000001" y="51.00000000000001" width="198" height="198" rx="43.56"/></clipPath></defs><g clip-path="url(#r)"><rect width="300" height="300" fill="#C9A24B"/>
+  <g transform="translate(55 55) rotate(0) scale(1.08 1.08) translate(0 0)">
+    <path d="M 108,109.6 L 140,109.6 L 140,132 A 16,16 0 0 1 108,132 Z" fill="#0D0D0D" fill-opacity="1" fill-rule="nonzero" />
+    <path d="M 108,44 A 16,16 0 0 1 140,44 L 140,132 A 16,16 0 0 1 108,132 Z" fill="none" fill-opacity="1" fill-rule="nonzero" stroke="#0D0D0D" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M 72,88 L 104,88 L 104,132 A 16,16 0 0 1 72,132 Z" fill="#0D0D0D" fill-opacity="1" fill-rule="nonzero" />
+    <path d="M 72,44 A 16,16 0 0 1 104,44 L 104,132 A 16,16 0 0 1 72,132 Z" fill="none" fill-opacity="1" fill-rule="nonzero" stroke="#0D0D0D" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"/>
+    <path d="M 36,119.2 L 68,119.2 L 68,132 A 16,16 0 0 1 36,132 Z" fill="#0D0D0D" fill-opacity="1" fill-rule="nonzero" />
+    <path d="M 36,44 A 16,16 0 0 1 68,44 L 68,132 A 16,16 0 0 1 36,132 Z" fill="none" fill-opacity="1" fill-rule="nonzero" stroke="#0D0D0D" stroke-opacity="1" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter"/>
+  </g>
+
+</g></svg>
